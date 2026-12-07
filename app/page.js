@@ -40,7 +40,7 @@ export default function Home() {
   return (
     <main>
       <Confete />
-      <h1>Página Quebrada</h1>
+      <h1>Em Construção</h1>
       <p className="frase">
         Estamos neste exato momento reconstruindo o Tabnews, um lugar na
         internet para quem trabalha com tecnologia e precisa consumir conteúdos
