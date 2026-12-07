@@ -6,7 +6,8 @@ describe("GET /", () => {
   test("retorna 200 e mostra Em Construção", async () => {
     const resposta = await fetch(`${urlBase}/`);
     expect(resposta.status).toBe(200);
-    expect(await resposta.text()).toContain("Em Construção");
+    // Confere o <h1>: o <title> do layout também contém "Em Construção".
+    expect(await resposta.text()).toMatch(/<h1[^>]*>Em Construção<\/h1>/);
   });
 });
 
