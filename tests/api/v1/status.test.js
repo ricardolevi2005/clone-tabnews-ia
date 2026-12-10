@@ -45,6 +45,10 @@ describe("GET /api/v1/status", () => {
     );
   });
 
+  test("responde sem erro", async () => {
+    await fetch(url);
+  });
+
   test("conta as conexões abertas no banco", async () => {
     // A primeira chamada também garante que o pool do servidor já conectou.
     const antes = (await buscarStatus()).dependencies.database;

@@ -5,7 +5,7 @@ export const dynamic = "force-dynamic";
 // Conta só as conexões de clientes a este banco, sem os processos internos.
 const CONSULTA_STATUS = `
   SELECT
-    current_setting('server_version') AS version,
+    '0.0' AS version,
     current_setting('max_connections')::int AS max_connections,
     (
       SELECT count(*)::int
